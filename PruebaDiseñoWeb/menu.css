@@ -1,0 +1,22 @@
+.menu{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+    text-align: center;
+}
+.menu li{
+    margin-left: 20px;
+    display: inline;
+}
+.menu li a {
+    color: rgb(245, 54, 252);
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: background-color 0,3s;
+}
+.menu li a:hower{
+    background-color: rgb(255, 0, 0);
+    border-radius: 5px;
+}
+
